@@ -1,5 +1,5 @@
 {
-  "name": "9laba_githubpages",
+  "name": "github_pages",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -22,7 +22,7 @@
     "start": "react-scripts start",
     "serve": "json-server --watch ./src/server/db/index.js --routes ./src/server/routes.json --port 3001",
     "save-json-api": "node ./src/scripts/save-json-api.js",
-    "build": "react-scripts build && npm run save-json-api && shx cp build/index.html build/404.html",
+    "build": "react-scripts build && npm run save-json-api",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "predeploy": "rm -rf build && npm run build",
